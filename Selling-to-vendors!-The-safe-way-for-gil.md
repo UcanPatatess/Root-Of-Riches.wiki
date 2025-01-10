@@ -1,14 +1,14 @@
 ### Requirements: AutoRetainer  
 Link: `https://love.puni.sh/ment.json`  
 
-![Guide Image #1](https://github.com/user-attachments/assets/c31dc7e2-0ad6-4d88-88c9-d4c8f34d4e6d)   
+![Guide Image 1](https://github.com/user-attachments/assets/b92bf59f-6836-4f83-84ca-6dd75c66898b)
+
 ### 1: Opening Settings  
 → Open up AutoRetainer   
    -→ Command for this is `/autoretainer`   
 → Click the setting icon   
 
-  
-![Share Image #2](https://github.com/user-attachments/assets/d374fb33-2ec5-4658-9784-d7c460073e67)  
+![Share Image #2](https://github.com/user-attachments/assets/625b77f4-6313-4c3a-8324-13af1c9a1760)
 
 ### 2: General Settings  
 Go to the following:  
@@ -22,7 +22,7 @@ Go to the following:
 ### 2B:   
 → If filling armory, enable `Allow selling items from Armory Chest`  
 
-![Share Image #3](https://github.com/user-attachments/assets/758ac5e1-676a-4ab2-a49d-206d1cf6365c)
+![Share Image #3](https://github.com/user-attachments/assets/34e0d14d-216d-4ced-9e19-fc1f566bdc5b)
 
 ### 3: Setting Up Sell List  
 Go to the following tab  
@@ -30,22 +30,23 @@ Go to the following tab
 **→ Automatic Selling**    
 **→ Unconditional Sell List**    
 
-→ Click `Mass addition/removal` dropdown   
-→ Click the dropbox `None selected`   
-
-![Share Image #4](https://github.com/user-attachments/assets/52023ab5-c29c-433b-b61b-9ccef2b76268)  
-
-![Share Image #5](https://github.com/user-attachments/assets/03d7f00b-2c82-4ef9-92db-64f853c5e0d9)
-
 ## Option 1: Adding Items Manually
 
 ### 4.1: Adding Specific Items Manually  
+
+![ffxiv_dx11_hWBqVw1jU4](https://github.com/user-attachments/assets/7b389ffb-5070-44fc-8738-b45fc977e37a)
+
+→ Click `Mass addition/removal` dropdown   
+→ Click the dropbox `None selected`   
 → Click the armor button `+Armor`  
+
+![Share Image #5](https://github.com/user-attachments/assets/9ab24bc8-7118-48ff-889c-3824206f64b5)
+
 → In the `filter by name` type in the turnin item's base name  
   → For A4N, `Prototype Gordian` is enough for this  
 → Clip the dropdown `Selected x Items`  
 
-![Share Image #6](https://github.com/user-attachments/assets/e1da0b6d-613a-47dc-8f45-86ceb2e363ab)  
+![Share Image #6](https://github.com/user-attachments/assets/2653c7fb-e175-4873-a2d6-ecfe5399be11)
 
 ### 5.1: Confirming Items    
 → Confirm that these are the items that you are wanting to add to the list    
@@ -70,7 +71,8 @@ Go to the following tab
 
 ### Final Results:
 
-![Share Image #7](https://github.com/user-attachments/assets/0432c3c1-759e-4b7b-adce-15db61bf8480)
+![Share Image #7](https://github.com/user-attachments/assets/caf096a4-8923-43c4-9dc1-2b9cc34484e2)
+
 
 
 All your items should look like the above ^^ + any other items that you have in the list originally
