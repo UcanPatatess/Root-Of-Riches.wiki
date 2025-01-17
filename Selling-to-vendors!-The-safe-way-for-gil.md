@@ -1,5 +1,8 @@
 ### Requirements: AutoRetainer  
 Link: `https://love.puni.sh/ment.json`  
+### **REQUIREMENT: RETAINERS MUST HAVE A JOB**  
+This is due to a bug with how it interacts with retainers (because the sole purpose of this plugin is for you to use... retainers.)  
+We're just using a feature that Limiana was kind enough to make and include, please don't pester them about this.
 
 ![Guide Image 1](https://github.com/user-attachments/assets/b92bf59f-6836-4f83-84ca-6dd75c66898b)
 
